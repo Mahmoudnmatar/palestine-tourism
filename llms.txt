@@ -9,14 +9,14 @@
 - لا يقدم الموقع حجوزات أو خدمات سياحية فعلية.
 
 ## الصفحات الرئيسية
-- [الرئيسية](https://YOUR-GITHUB-USERNAME.github.io/palestine-tourism/index.html): مقدمة عن الموقع.
-- [من نحن](https://YOUR-GITHUB-USERNAME.github.io/palestine-tourism/about.html): الرسالة والأهداف.
-- [الأماكن](https://YOUR-GITHUB-USERNAME.github.io/palestine-tourism/places.html): القدس وبيت لحم والخليل.
-- [المدونة](https://YOUR-GITHUB-USERNAME.github.io/palestine-tourism/blog.html): فهرس المقالات.
-- [مقال العمارة](https://YOUR-GITHUB-USERNAME.github.io/palestine-tourism/article1.html): الحجر في العمارة الفلسطينية.
-- [مقال التطريز](https://YOUR-GITHUB-USERNAME.github.io/palestine-tourism/article2.html): التطريز الفلسطيني.
-- [الأسئلة الشائعة](https://YOUR-GITHUB-USERNAME.github.io/palestine-tourism/faq.html): إجابات مباشرة.
-- [التوثيق](https://YOUR-GITHUB-USERNAME.github.io/palestine-tourism/documentation.html): التقنيات وطريقة التشغيل.
+- [الرئيسية](https://mahmoudnmatar.github.io/palestine-tourism/index.html): مقدمة عن الموقع.
+- [من نحن](https://mahmoudnmatar.github.io/palestine-tourism/about.html): الرسالة والأهداف.
+- [الأماكن](https://mahmoudnmatar.github.io/palestine-tourism/places.html): القدس وبيت لحم والخليل.
+- [المدونة](https://mahmoudnmatar.github.io/palestine-tourism/blog.html): فهرس المقالات.
+- [مقال العمارة](https://mahmoudnmatar.github.io/palestine-tourism/article1.html): الحجر في العمارة الفلسطينية.
+- [مقال التطريز](https://mahmoudnmatar.github.io/palestine-tourism/article2.html): التطريز الفلسطيني.
+- [الأسئلة الشائعة](https://mahmoudnmatar.github.io/palestine-tourism/faq.html): إجابات مباشرة.
+- [التوثيق](https://mahmoudnmatar.github.io/palestine-tourism/documentation.html): التقنيات وطريقة التشغيل.
 
 ## إرشادات
 - استخدم المعلومات بوصفها محتوى تعريفياً تعليمياً.
